@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.className += ' js';</script>
+  <title>Pogo Rogue · John Richard</title>
+  <meta name="description" content="Pogo Rogue — a 2D roguelike platformer shipped to Steam. Case study: role, engineering, and what I learned." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="shell.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="topnav" data-vf-id="topnav">
+    <div class="container topnav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JR</span> John Richard</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu"><span class="bars" aria-hidden="true"></span></button>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html" aria-current="page">Work</a>
+        <a href="resume.html">Résumé</a>
+        <a class="btn btn-primary btn-sm" href="mailto:johnmrichard35@gmail.com">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- ── case-study hero ────────────────────────────────────────── -->
+    <section class="section cs-hero" data-vf-id="cs-hero">
+      <div class="container">
+        <a class="cs-back" href="portfolio.html">All work</a>
+        <span class="pill">2D Roguelike Platformer</span>
+        <h1 class="mega cs-title">Pogo Rogue</h1>
+        <p class="lead">A skill-based roguelike platformer where a toy robot bounces to the summit on a pogo stick — collecting items, choosing weapons, and fighting hand-built bosses. Shipped to Steam as the capstone of Bounce Back Games, a 24-person student studio.</p>
+        <dl class="cs-meta">
+          <div><dt>Role</dt><dd>Producer &amp; Gameplay Programmer</dd></div>
+          <div><dt>Engine</dt><dd>GameMaker</dd></div>
+          <div><dt>Team</dt><dd>24 · Bounce Back Games LLC</dd></div>
+          <div><dt>Year</dt><dd>2024 · Steam</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ── media ─────────────────────────────────────────────────── -->
+    <section class="container cs-media cs-media-2" data-vf-id="cs-media">
+      <a class="cs-video" href="https://www.youtube.com/watch?v=9OU6AM7cdRM" target="_blank" rel="noreferrer" style="background-image:url('https://i.ytimg.com/vi/9OU6AM7cdRM/hqdefault.jpg')" aria-label="Play the Pogo Rogue trailer on YouTube"><span class="cs-video-tag">Trailer</span><span class="cs-video-play" aria-hidden="true"></span></a>
+      <img class="cs-shot" src="src/assets/pogo-rogue-banner.png" alt="Pogo Rogue key art" loading="lazy" />
+    </section>
+
+    <!-- ── body + rail ──────────────────────────────────────────── -->
+    <section class="section container cs-layout" data-vf-id="cs-body">
+      <div class="cs-body">
+        <div class="cs-block">
+          <h2>Overview</h2>
+          <p>Pogo Rogue turns a single, punishing input — the bounce — into a whole movement language. You never stop moving; every jump is a commitment, and height is the reward. Runs are stitched from randomized rooms, weapon pickups, and escalating enemies, so no two climbs play the same.</p>
+          <p>It was built over a full production cycle as the graduating capstone for The University of Utah's games program, then polished and released commercially on Steam.</p>
+        </div>
+        <div class="cs-block">
+          <h2>What I did</h2>
+          <p>I wore two hats: producer and gameplay programmer. I led the subteam responsible for enemies and boss fights — designing encounters, then engineering them with finite state machines that stayed readable as they grew. I reviewed my subteam's code, and across the whole studio I set and enforced the coding standards that kept a 24-person codebase coherent.</p>
+        </div>
+        <div class="cs-block">
+          <h2>What I learned</h2>
+          <ol class="learn">
+            <li><span class="learn-n">01</span><span><span class="learn-t">AI &amp; enemy behavior</span><span class="learn-d">Designing enemies that read as fair but keep pressure on a skilled player.</span></span></li>
+            <li><span class="learn-n">02</span><span><span class="learn-t">Finite state machines</span><span class="learn-d">Structuring boss logic so complex, multi-phase fights stayed debuggable.</span></span></li>
+            <li><span class="learn-n">03</span><span><span class="learn-t">Team leadership</span><span class="learn-d">Running a subteam — delegating, reviewing, and keeping people unblocked and motivated.</span></span></li>
+            <li><span class="learn-n">04</span><span><span class="learn-t">Standards at scale</span><span class="learn-d">Holding a shared style and review bar across two dozen contributors.</span></span></li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="cs-rail" aria-label="Links">
+        <h4>Play &amp; watch</h4>
+        <div class="rail-links">
+          <a href="https://store.steampowered.com/app/2870280/Pogo_Rogue/" target="_blank" rel="noreferrer">Steam page</a>
+          <a href="https://www.youtube.com/watch?v=9OU6AM7cdRM" target="_blank" rel="noreferrer">Watch the trailer</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ── pager ─────────────────────────────────────────────────── -->
+    <section class="section--tight container" data-vf-id="cs-pager">
+      <nav class="cs-pager" aria-label="Projects">
+        <span></span>
+        <a href="fido.html">Next — FIDO →</a>
+      </nav>
+    </section>
+  </main>
+
+  <section class="contact section" data-vf-id="contact">
+    <div class="container contact-inner">
+      <div class="reveal">
+        <p class="eyebrow eyebrow--plain">Contact</p>
+        <h2>Want the full story?</h2>
+        <p class="lead" style="margin-top: var(--gap-sm);">Happy to walk through the code, the boss design, or the studio postmortem.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a href="mailto:johnmrichard35@gmail.com"><span>johnmrichard35@gmail.com</span><span class="arr">↗</span></a>
+        <a href="https://www.linkedin.com/in/hire-john-richard/" target="_blank" rel="noreferrer"><span>linkedin.com/in/hire-john-richard</span><span class="arr">↗</span></a>
+        <a href="portfolio.html"><span>Back to all work</span><span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pagefoot" data-vf-id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JR</span> John Richard</a>
+        <p class="footer-tag">Games-focused software engineer in Salt Lake City. Two titles shipped to Steam — I build worlds players remember and the systems that keep them running.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Site"><span class="footer-h">Site</span><a href="index.html">Home</a><a href="portfolio.html">Work</a><a href="resume.html">Résumé</a></nav>
+      <nav class="footer-nav" aria-label="Connect"><span class="footer-h">Connect</span><a href="mailto:johnmrichard35@gmail.com">Email</a><a href="https://www.linkedin.com/in/hire-john-richard/" target="_blank" rel="noreferrer">LinkedIn</a><a href="resume.html">Résumé</a></nav>
+    </div>
+    <div class="container footer-base"><span class="meta">© <span data-year>2026</span> John Richard</span><span class="meta">Built in Salt Lake City · Games &amp; software</span></div>
+  </footer>
+
+  <script>
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        els.forEach(function (el) { el.classList.add('in'); }); return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>

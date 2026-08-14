@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "resume.html",
+  "entry": "resume.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-08-13T19:57:00.136Z",
+  "updatedAt": "2026-08-13T19:57:00.136Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}

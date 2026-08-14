@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.className += ' js';</script>
+  <title>FIDO · John Richard</title>
+  <meta name="description" content="FIDO — a 3D top-down horror game built in Unity and published on Steam." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="shell.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="topnav" data-vf-id="topnav">
+    <div class="container topnav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JR</span> John Richard</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu"><span class="bars" aria-hidden="true"></span></button>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html" aria-current="page">Work</a>
+        <a href="resume.html">Résumé</a>
+        <a class="btn btn-primary btn-sm" href="mailto:johnmrichard35@gmail.com">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="section cs-hero" data-vf-id="cs-hero">
+      <div class="container">
+        <a class="cs-back" href="portfolio.html">All work</a>
+        <span class="pill">3D Horror</span>
+        <h1 class="mega cs-title">FIDO</h1>
+        <p class="lead">A suspenseful top-down 3D horror game: a dog-sitting job turns demonic, and the only way to fight back is to translate ancient runes under pressure. Built in Unity for a Traditional Game Development course and published on Steam.</p>
+        <dl class="cs-meta">
+          <div><dt>Role</dt><dd>Designer &amp; Programmer</dd></div>
+          <div><dt>Engine</dt><dd>Unity · C#</dd></div>
+          <div><dt>Context</dt><dd>Traditional Game Dev</dd></div>
+          <div><dt>Where</dt><dd>Steam</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="container cs-media cs-media-2" data-vf-id="cs-media">
+      <a class="cs-video" href="https://www.youtube.com/watch?v=9SxZdXFNTGE" target="_blank" rel="noreferrer" style="background-image:url('https://i.ytimg.com/vi/9SxZdXFNTGE/hqdefault.jpg')" aria-label="Play the FIDO trailer on YouTube"><span class="cs-video-tag">Trailer</span><span class="cs-video-play" aria-hidden="true"></span></a>
+      <img class="cs-shot" src="src/assets/fido-banner.jpg" alt="FIDO key art" loading="lazy" />
+    </section>
+
+    <section class="section container cs-layout" data-vf-id="cs-body">
+      <div class="cs-body">
+        <div class="cs-block">
+          <h2>Overview</h2>
+          <p>You take a routine dog-sitting gig and slowly realize the animal in your care is something else entirely. FIDO blends stealth-horror evasion with a puzzle core: to damage the demon, you decode an ancient text and hit the runes it demands — turning translation itself into the combat system.</p>
+          <p>It was scoped, built, and shipped by a class team for a course in Traditional Game Development, then released on Steam.</p>
+        </div>
+        <div class="cs-block">
+          <h2>What I did</h2>
+          <p>I worked as both designer and programmer. I helped design the rune-translation combat loop — mapping keys to glyphs so fighting back feels like literacy under fear. I programmed player movement and a mouse-directed flashlight that carries most of the game's atmosphere, and I built the task system that gives each night its structure and progression.</p>
+        </div>
+        <div class="cs-block">
+          <h2>What I learned</h2>
+          <ol class="learn">
+            <li><span class="learn-n">01</span><span><span class="learn-t">Collisions &amp; physics</span><span class="learn-d">Detection and response solid enough for evasion to feel fair in the dark.</span></span></li>
+            <li><span class="learn-n">02</span><span><span class="learn-t">Environmental storytelling</span><span class="learn-d">Designing spaces that build dread through layout and light, not exposition.</span></span></li>
+            <li><span class="learn-n">03</span><span><span class="learn-t">Unity &amp; C#</span><span class="learn-d">Scripting interactive systems — lighting, tasks, and the combat loop.</span></span></li>
+            <li><span class="learn-n">04</span><span><span class="learn-t">Shipping imperfect</span><span class="learn-d">FIDO is admittedly buggy; finishing and publishing it taught me where collaborative scope breaks down — and the value of shipping anyway.</span></span></li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="cs-rail" aria-label="Links">
+        <h4>Play &amp; watch</h4>
+        <div class="rail-links">
+          <a href="https://store.steampowered.com/app/1946330/FIDO/" target="_blank" rel="noreferrer">Steam page</a>
+          <a href="https://www.youtube.com/watch?v=9SxZdXFNTGE" target="_blank" rel="noreferrer">Watch the trailer</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section--tight container" data-vf-id="cs-pager">
+      <nav class="cs-pager" aria-label="Projects">
+        <a href="pogo-rogue.html">← Pogo Rogue</a>
+        <a href="blindside.html">Next — Blindside →</a>
+      </nav>
+    </section>
+  </main>
+
+  <section class="contact section" data-vf-id="contact">
+    <div class="container contact-inner">
+      <div class="reveal">
+        <p class="eyebrow eyebrow--plain">Contact</p>
+        <h2>Want the full story?</h2>
+        <p class="lead" style="margin-top: var(--gap-sm);">Happy to walk through the combat design, the lighting, or the postmortem.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a href="mailto:johnmrichard35@gmail.com"><span>johnmrichard35@gmail.com</span><span class="arr">↗</span></a>
+        <a href="https://www.linkedin.com/in/hire-john-richard/" target="_blank" rel="noreferrer"><span>linkedin.com/in/hire-john-richard</span><span class="arr">↗</span></a>
+        <a href="portfolio.html"><span>Back to all work</span><span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pagefoot" data-vf-id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JR</span> John Richard</a>
+        <p class="footer-tag">Games-focused software engineer in Salt Lake City. Two titles shipped to Steam — I build worlds players remember and the systems that keep them running.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Site"><span class="footer-h">Site</span><a href="index.html">Home</a><a href="portfolio.html">Work</a><a href="resume.html">Résumé</a></nav>
+      <nav class="footer-nav" aria-label="Connect"><span class="footer-h">Connect</span><a href="mailto:johnmrichard35@gmail.com">Email</a><a href="https://www.linkedin.com/in/hire-john-richard/" target="_blank" rel="noreferrer">LinkedIn</a><a href="resume.html">Résumé</a></nav>
+    </div>
+    <div class="container footer-base"><span class="meta">© <span data-year>2026</span> John Richard</span><span class="meta">Built in Salt Lake City · Games &amp; software</span></div>
+  </footer>
+
+  <script>
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        els.forEach(function (el) { el.classList.add('in'); }); return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>

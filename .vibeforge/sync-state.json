@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "autoSync": true,
+  "updatedAt": 1786740062135,
+  "entries": [
+    {
+      "kbDocumentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+      "title": "README",
+      "lastSyncedHash": "64bbe62c839d74264df064245f54809e6935c81b0b0d3ab9e93aeaf2afe82a52",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "notes/ingest/readme.md"
+    },
+    {
+      "kbDocumentId": "4e5bda59-d267-44ff-b8b3-50264f9373e7",
+      "title": "checklist-phase-1",
+      "lastSyncedHash": "219af6da883b615c1b70491c3193de0ef69e2b75f660c19fcda792916bb9a9f6",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "orchestration/checklist-phase-1.md"
+    },
+    {
+      "kbDocumentId": "9a7969b2-0079-4286-a194-b5a026ffffa6",
+      "title": "checklist-phase-2",
+      "lastSyncedHash": "923743f0b43ef9aa4f2927c8efb25d1e3ded3afc4aad5f1e5d300a5b8bb01959",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "orchestration/checklist-phase-2.md"
+    },
+    {
+      "kbDocumentId": "ba17a11e-a069-46a1-9d95-e4853429a8f3",
+      "title": "checklist-phase-3",
+      "lastSyncedHash": "c1757fcecb4e0dfdaa474409595378686e2ca1b02664c8ffb0fc0401cf374c63",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "orchestration/checklist-phase-3.md"
+    },
+    {
+      "kbDocumentId": "df0d22d5-c216-4089-b853-cd4ae1491889",
+      "title": "checklist",
+      "lastSyncedHash": "e0e6fa3ae3998bcad16b206f6807da53451e67d7d8e2436babb93b42dfd417c3",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "notes/ingest/checklist.md"
+    },
+    {
+      "kbDocumentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+      "title": "DESIGN",
+      "lastSyncedHash": "ac24154ab1694bf36ae115de1a1214cbddc7794eb06b9276f9d82ac3828d5c67",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "notes/ingest/design.md"
+    },
+    {
+      "kbDocumentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+      "title": "layouts",
+      "lastSyncedHash": "0b550d8981421d51cd4e00b2ead23ee01760658c42ad0d70cd2e52786f301352",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "notes/ingest/layouts.md"
+    },
+    {
+      "kbDocumentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+      "title": "SKILL",
+      "lastSyncedHash": "c2419950280edbd084434ec82ed73091e6cf0880f19e4f84961afbd3512f8d99",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "notes/ingest/skill.md"
+    },
+    {
+      "kbDocumentId": "4a24ff23-51e8-4b5b-8a92-9282e274d120",
+      "title": "checklist-phase-4",
+      "lastSyncedHash": "efe6d7f09c28f8ca0f8dffcec1522a156825ff2ea0f210680106e767da643c8b",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "orchestration/checklist-phase-4.md"
+    },
+    {
+      "kbDocumentId": "a271d0df-6496-4236-ada5-e17384ab420f",
+      "title": "checklist-phase-5",
+      "lastSyncedHash": "3e41591ce549a9ea181c97612662f609f5be61de1394e2806fa59354ca1416d2",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "orchestration/checklist-phase-5.md"
+    },
+    {
+      "kbDocumentId": "916234d0-e73c-478a-a604-fae6295e8ca6",
+      "title": "checklist-phase-6",
+      "lastSyncedHash": "de7b8e68438ee21d22f7d21907e14a36c161e267c83497e465b1c4c926e96eef",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "orchestration/runs/33f02651-31dd-43ff-a62e-274dc5585b69/checklist.md"
+    },
+    {
+      "kbDocumentId": "14e5162b-add5-4cc8-a031-7fc591b686ba",
+      "title": "completion",
+      "lastSyncedHash": "56b0fb28a4772dc6945b69de2ab48726ec2cf4180883db99d7551868a3db4bf4",
+      "lastSyncedAt": 1786740062135,
+      "vaultRelativePath": "orchestration/runs/33f02651-31dd-43ff-a62e-274dc5585b69/completion.md"
+    }
+  ]
+}

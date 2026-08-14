@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "blindside.html",
+  "entry": "blindside.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-08-12T20:11:07.434Z",
+  "updatedAt": "2026-08-12T20:11:07.434Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}

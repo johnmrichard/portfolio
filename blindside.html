@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.className += ' js';</script>
+  <title>Blindside · John Richard</title>
+  <meta name="description" content="Blindside — an offline two-player co-op platformer about communication. Case study: role, design, and what I learned." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="shell.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="topnav" data-vf-id="topnav">
+    <div class="container topnav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JR</span> John Richard</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu"><span class="bars" aria-hidden="true"></span></button>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html" aria-current="page">Work</a>
+        <a href="resume.html">Résumé</a>
+        <a class="btn btn-primary btn-sm" href="mailto:johnmrichard35@gmail.com">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="section cs-hero" data-vf-id="cs-hero">
+      <div class="container">
+        <a class="cs-back" href="portfolio.html">All work</a>
+        <span class="pill">Co-op Puzzle Platformer</span>
+        <h1 class="mega cs-title">Blindside</h1>
+        <p class="lead">An offline two-player co-op platformer built on one idea: you can only see half the level, and your partner sees the rest. To get through, you have to talk. Made for a course in Alternative Game Development, where communication itself was the assignment.</p>
+        <dl class="cs-meta">
+          <div><dt>Role</dt><dd>Art · Programming · Design</dd></div>
+          <div><dt>Type</dt><dd>Offline 2-player co-op</dd></div>
+          <div><dt>Context</dt><dd>Alternative Game Dev</dd></div>
+          <div><dt>Where</dt><dd>itch.io</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="container cs-media cs-media-2" data-vf-id="cs-media">
+      <a class="cs-video" href="https://www.youtube.com/watch?v=Q6QDNTmi5Lc" target="_blank" rel="noreferrer" style="background-image:url('https://i.ytimg.com/vi/Q6QDNTmi5Lc/hqdefault.jpg')" aria-label="Play the Blindside trailer on YouTube"><span class="cs-video-tag">Trailer</span><span class="cs-video-play" aria-hidden="true"></span></a>
+      <img class="cs-shot" src="src/assets/blindside-banner.png" alt="Blindside key art" loading="lazy" />
+    </section>
+
+    <section class="section container cs-layout" data-vf-id="cs-body">
+      <div class="cs-body">
+        <div class="cs-block">
+          <h2>Overview</h2>
+          <p>Blindside splits one level across two screens and two players. Each person sees only their half of what's ahead — a gap, a hazard, a moving platform — so progress depends entirely on describing it out loud and trusting your partner's read. The design makes verbal communication the actual mechanic, not a nicety.</p>
+          <p>It was built for a course in Alternative Game Development, whose brief was to put an unconventional interaction at the center of the game.</p>
+        </div>
+        <div class="cs-block">
+          <h2>What I did</h2>
+          <p>I contributed across art, programming, and design. I created and animated much of the visual language — backgrounds, cutscenes, tilesets, and interactables — to hold a cohesive look. I helped implement the split-visibility system and core interactions, and I designed levels and puzzles tuned specifically to force communication rather than reward solo play.</p>
+        </div>
+        <div class="cs-block">
+          <h2>What I learned</h2>
+          <ol class="learn">
+            <li><span class="learn-n">01</span><span><span class="learn-t">Level design</span><span class="learn-d">Building layouts that only resolve through two-way coordination.</span></span></li>
+            <li><span class="learn-n">02</span><span><span class="learn-t">Animation</span><span class="learn-d">Smooth, readable motion that sells feedback across two separate screens.</span></span></li>
+            <li><span class="learn-n">03</span><span><span class="learn-t">Storyboarding</span><span class="learn-d">Planning narrative and flow so the player journey stayed coherent.</span></span></li>
+            <li><span class="learn-n">04</span><span><span class="learn-t">Puzzle design</span><span class="learn-d">Puzzles that are challenging and fair, and demand real teamwork to solve.</span></span></li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="cs-rail" aria-label="Links">
+        <h4>Play &amp; watch</h4>
+        <div class="rail-links">
+          <a href="https://waffleworks.itch.io/blindside" target="_blank" rel="noreferrer">Play on itch.io</a>
+          <a href="https://www.youtube.com/watch?v=Q6QDNTmi5Lc" target="_blank" rel="noreferrer">Watch the trailer</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section--tight container" data-vf-id="cs-pager">
+      <nav class="cs-pager" aria-label="Projects">
+        <a href="fido.html">← FIDO</a>
+        <a href="wormwood.html">Next — Wormwood →</a>
+      </nav>
+    </section>
+  </main>
+
+  <section class="contact section" data-vf-id="contact">
+    <div class="container contact-inner">
+      <div class="reveal">
+        <p class="eyebrow eyebrow--plain">Contact</p>
+        <h2>Want the full story?</h2>
+        <p class="lead" style="margin-top: var(--gap-sm);">Happy to walk through the split-screen system, the puzzle design, or the art pipeline.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a href="mailto:johnmrichard35@gmail.com"><span>johnmrichard35@gmail.com</span><span class="arr">↗</span></a>
+        <a href="https://www.linkedin.com/in/hire-john-richard/" target="_blank" rel="noreferrer"><span>linkedin.com/in/hire-john-richard</span><span class="arr">↗</span></a>
+        <a href="portfolio.html"><span>Back to all work</span><span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pagefoot" data-vf-id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JR</span> John Richard</a>
+        <p class="footer-tag">Games-focused software engineer in Salt Lake City. Two titles shipped to Steam — I build worlds players remember and the systems that keep them running.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Site"><span class="footer-h">Site</span><a href="index.html">Home</a><a href="portfolio.html">Work</a><a href="resume.html">Résumé</a></nav>
+      <nav class="footer-nav" aria-label="Connect"><span class="footer-h">Connect</span><a href="mailto:johnmrichard35@gmail.com">Email</a><a href="https://www.linkedin.com/in/hire-john-richard/" target="_blank" rel="noreferrer">LinkedIn</a><a href="resume.html">Résumé</a></nav>
+    </div>
+    <div class="container footer-base"><span class="meta">© <span data-year>2026</span> John Richard</span><span class="meta">Built in Salt Lake City · Games &amp; software</span></div>
+  </footer>
+
+  <script>
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        els.forEach(function (el) { el.classList.add('in'); }); return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>

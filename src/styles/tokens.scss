@@ -1,0 +1,310 @@
+// ============================================================================
+//  SPLASH — Design Tokens
+//  Art direction: dark, cinematic, game-splash-screen energy.
+//  See src/styles/DESIGN.md for the full art direction.
+//
+//  This file is the single source of truth for the design system.
+//  - The `:root` block below exposes canonical CSS custom properties
+//    (dark-first). Prefer consuming these via var(--token) everywhere.
+//  - SCSS `$` variables + maps mirror the core tokens for `.module.scss`
+//    files that need compile-time values.
+//
+//  Phase-1 / task-1 = DEFINITION only. Wiring the app onto these tokens
+//  (theme provider, base styles, migrating existing modules) is task-2.
+//  The legacy `variables.scss` is intentionally left untouched so the
+//  current build keeps working until task-2 performs the migration.
+// ============================================================================
+
+:root {
+  // ---------------------------------------------------------------------------
+  //  COLOR — dark-first. All hues sit on a cool blue-black axis (~262°) so the
+  //  gold + cyan accents read as light sources against a night scene.
+  //  Authored in OKLch for perceptually even steps and predictable contrast.
+  // ---------------------------------------------------------------------------
+
+  // Backgrounds (depth stack: void → canvas → panel → raised)
+  --bg-void:      oklch(9%  0.012 264);   // deepest layer, behind atmosphere
+  --bg:           oklch(14% 0.014 264);   // base canvas
+  --surface:      oklch(18% 0.016 264);   // cards, panels
+  --surface-2:    oklch(22% 0.018 264);   // raised / hovered surfaces
+  --surface-3:    oklch(27% 0.018 263);   // popovers, inputs, active rows
+
+  // Foreground / text
+  --fg:           oklch(96% 0.006 250);   // primary text, near-white (cool)
+  --fg-muted:     oklch(72% 0.012 255);   // secondary text
+  --fg-subtle:    oklch(54% 0.014 258);   // captions, disabled, metadata
+  --fg-inverse:   oklch(16% 0.02  264);   // text on bright accent fills
+
+  // Lines / borders
+  --border:        oklch(28% 0.014 262);  // default hairline
+  --border-strong: oklch(38% 0.016 262);  // emphasised divider / input focus ring base
+  --border-subtle: oklch(23% 0.012 263);  // whisper-thin internal rules
+
+  // Signature accent — luminous gold (the "splash"): evolution of the
+  // portfolio's historical amber #efb11d, re-lit for a dark canvas.
+  --accent:        oklch(80% 0.152 78);
+  --accent-strong: oklch(72% 0.162 66);   // pressed / deeper amber
+  --accent-fg:     oklch(18% 0.03  70);   // text/icons on an accent fill
+
+  // Secondary accent — electric cyan for interactive highlights, links,
+  // focus, "energy". Used sparingly; never competes with the gold.
+  --accent-cool:        oklch(78% 0.128 215);
+  --accent-cool-strong: oklch(70% 0.132 220);
+
+  // Status
+  --success: oklch(76% 0.150 155);
+  --warn:    oklch(82% 0.135 95);
+  --danger:  oklch(64% 0.195 27);
+  --info:    var(--accent-cool);
+
+  // Derived tints (documented recipe; derive on the spot with color-mix,
+  // do not proliferate --accent-50/100/... tokens).
+  --accent-tint:      color-mix(in oklab, var(--accent) 14%, transparent);
+  --accent-cool-tint: color-mix(in oklab, var(--accent-cool) 14%, transparent);
+  --fg-tint:          color-mix(in oklab, var(--fg) 8%, transparent);
+
+  // ---------------------------------------------------------------------------
+  //  TYPOGRAPHY
+  //  Display = Space Grotesk (bold, technical, splash-title energy).
+  //  Body    = Inter (quiet, highly legible — body only, never display).
+  //  Mono    = JetBrains Mono (numerics, eyebrows, code — the engineer voice).
+  //  Fonts are declared here as stacks; task-2 loads the web fonts.
+  // ---------------------------------------------------------------------------
+  --font-display: "Space Grotesk", "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-body:    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  // Fluid type scale (min → preferred(vw) → max). Cinematic hero jump at the top.
+  --text-2xs:     0.6875rem;                                   // 11px — mono micro-labels
+  --text-xs:      0.75rem;                                     // 12px
+  --text-sm:      0.875rem;                                    // 14px
+  --text-base:    1rem;                                        // 16px — body
+  --text-md:      1.0625rem;                                   // 17px — lead body
+  --text-lg:      clamp(1.125rem, 0.9rem + 0.6vw, 1.375rem);   // 18–22px
+  --text-xl:      clamp(1.375rem, 1.05rem + 1vw, 1.875rem);    // 22–30px
+  --text-2xl:     clamp(1.75rem, 1.2rem + 1.8vw, 2.75rem);     // 28–44px — section heads
+  --text-3xl:     clamp(2.25rem, 1.3rem + 3vw, 3.75rem);       // 36–60px
+  --display-sm:   clamp(2.75rem, 1.4rem + 5vw, 5rem);          // 44–80px
+  --display-md:   clamp(3.5rem, 1.4rem + 8vw, 7rem);           // 56–112px
+  --display-lg:   clamp(4rem, 1rem + 12vw, 9.5rem);            // 64–152px — hero splash
+
+  // Weights
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  // Line heights
+  --leading-none:    1;
+  --leading-tight:   1.08;   // display
+  --leading-snug:    1.25;   // headings
+  --leading-normal:  1.55;   // body
+  --leading-relaxed: 1.7;    // long-form
+
+  // Tracking (letter-spacing)
+  --tracking-display:  -0.02em;   // tighten big display type
+  --tracking-tight:    -0.01em;
+  --tracking-normal:   0;
+  --tracking-wide:     0.02em;
+  --tracking-label:    0.16em;    // mono eyebrows / all-caps kickers
+
+  // ---------------------------------------------------------------------------
+  //  SPACING — 4px base rhythm.
+  // ---------------------------------------------------------------------------
+  --space-3xs: 0.125rem;  //  2px
+  --space-2xs: 0.25rem;   //  4px
+  --space-xs:  0.5rem;    //  8px
+  --space-sm:  0.75rem;   // 12px
+  --space-md:  1rem;      // 16px
+  --space-lg:  1.5rem;    // 24px
+  --space-xl:  2rem;      // 32px
+  --space-2xl: 3rem;      // 48px
+  --space-3xl: 4rem;      // 64px
+  --space-4xl: 6rem;      // 96px
+  --space-5xl: 8rem;      // 128px
+  --space-6xl: 12rem;     // 192px — cinematic section breathing room
+
+  // Layout
+  --container-max: 1200px;
+  --container-wide: 1440px;
+  --gutter:        clamp(1.25rem, 0.5rem + 3vw, 3rem);
+  --header-height: 72px;   // preserved from legacy variables.scss
+  --footer-height: 128px;  // preserved from legacy variables.scss
+
+  // ---------------------------------------------------------------------------
+  //  RADII — cinematic = mostly crisp; soften only interactive surfaces.
+  // ---------------------------------------------------------------------------
+  --radius-xs:   3px;
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-pill: 999px;
+
+  // ---------------------------------------------------------------------------
+  //  ELEVATION — on a dark canvas depth comes from ambient shadow + a light
+  //  source. `--glow-*` are the "splash" light bloom; use at most one per view.
+  // ---------------------------------------------------------------------------
+  --elev-0: none;
+  --elev-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --elev-2: 0 4px 12px rgb(0 0 0 / 0.45), 0 1px 2px rgb(0 0 0 / 0.5);
+  --elev-3: 0 12px 32px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.55);
+  --elev-4: 0 24px 64px rgb(0 0 0 / 0.55), 0 4px 12px rgb(0 0 0 / 0.6);
+
+  --glow-accent: 0 0 0 1px color-mix(in oklab, var(--accent) 40%, transparent),
+                 0 0 40px color-mix(in oklab, var(--accent) 32%, transparent);
+  --glow-cool:   0 0 0 1px color-mix(in oklab, var(--accent-cool) 40%, transparent),
+                 0 0 40px color-mix(in oklab, var(--accent-cool) 30%, transparent);
+
+  // Focus ring (accessible, high-contrast, cyan energy)
+  --ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent-cool);
+
+  // ---------------------------------------------------------------------------
+  //  MOTION — cinematic timing. Slow, weighted entrances; snappy feedback.
+  // ---------------------------------------------------------------------------
+  --dur-instant:   80ms;
+  --dur-fast:      160ms;
+  --dur-base:      240ms;
+  --dur-slow:      420ms;
+  --dur-cinematic: 720ms;   // hero splash / scene transitions
+
+  --ease-standard:  cubic-bezier(0.4, 0, 0.2, 1);      // general UI
+  --ease-out:       cubic-bezier(0.16, 1, 0.3, 1);     // entrances (decelerate)
+  --ease-in:        cubic-bezier(0.4, 0, 1, 1);        // exits (accelerate)
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);    // dramatic settle
+  --ease-emphasis:  cubic-bezier(0.34, 1.56, 0.64, 1); // slight overshoot / pop
+
+  // Reusable transition presets
+  --transition-color: color var(--dur-base) var(--ease-standard),
+                      background-color var(--dur-base) var(--ease-standard),
+                      border-color var(--dur-base) var(--ease-standard);
+  --transition-transform: transform var(--dur-base) var(--ease-out);
+
+  // ---------------------------------------------------------------------------
+  //  TEXTURE & ATMOSPHERE — the cinematic layer. Reuses existing grit/dither
+  //  assets. `--atmosphere` is a soft accent bloom for hero backdrops;
+  //  `--vignette` darkens edges for a filmic frame.
+  // ---------------------------------------------------------------------------
+  --texture-grain:    url("../assets/grit-alpha.png");
+  --texture-grain-sm: url("../assets/grit.png");
+  --grain-opacity:    0.05;
+
+  --atmosphere: radial-gradient(
+    120% 90% at 50% -10%,
+    color-mix(in oklab, var(--accent) 16%, transparent) 0%,
+    transparent 55%
+  );
+  --vignette: radial-gradient(
+    120% 120% at 50% 45%,
+    transparent 55%,
+    color-mix(in oklab, var(--bg-void) 85%, transparent) 100%
+  );
+
+  // ---------------------------------------------------------------------------
+  //  Z-INDEX scale
+  // ---------------------------------------------------------------------------
+  --z-base:    0;
+  --z-raised:  10;
+  --z-sticky:  100;
+  --z-overlay: 1000;
+  --z-modal:   1100;
+  --z-toast:   1200;
+}
+
+// Respect reduced-motion globally: collapse cinematic durations.
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast:      1ms;
+    --dur-base:      1ms;
+    --dur-slow:      1ms;
+    --dur-cinematic: 1ms;
+  }
+}
+
+// ============================================================================
+//  SCSS MIRRORS — compile-time values for `.module.scss` files.
+//  These intentionally duplicate the canonical CSS custom properties above.
+//  When a module needs a runtime-themeable value, prefer var(--token).
+// ============================================================================
+
+// Color
+$color-bg-void:       oklch(9%  0.012 264);
+$color-bg:            oklch(14% 0.014 264);
+$color-surface:       oklch(18% 0.016 264);
+$color-surface-2:     oklch(22% 0.018 264);
+$color-surface-3:     oklch(27% 0.018 263);
+$color-fg:            oklch(96% 0.006 250);
+$color-fg-muted:      oklch(72% 0.012 255);
+$color-fg-subtle:     oklch(54% 0.014 258);
+$color-border:        oklch(28% 0.014 262);
+$color-border-strong: oklch(38% 0.016 262);
+$color-accent:        oklch(80% 0.152 78);
+$color-accent-strong: oklch(72% 0.162 66);
+$color-accent-cool:   oklch(78% 0.128 215);
+$color-success:       oklch(76% 0.150 155);
+$color-warn:          oklch(82% 0.135 95);
+$color-danger:        oklch(64% 0.195 27);
+
+// Type
+$font-display: "Space Grotesk", "Archivo", ui-sans-serif, system-ui, sans-serif;
+$font-body:    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+$font-mono:    "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+// Spacing
+$space-2xs: 0.25rem;
+$space-xs:  0.5rem;
+$space-sm:  0.75rem;
+$space-md:  1rem;
+$space-lg:  1.5rem;
+$space-xl:  2rem;
+$space-2xl: 3rem;
+$space-3xl: 4rem;
+$space-4xl: 6rem;
+
+// Radii
+$radius-sm:   6px;
+$radius-md:   10px;
+$radius-lg:   16px;
+$radius-pill: 999px;
+
+// Motion
+$dur-fast:      160ms;
+$dur-base:      240ms;
+$dur-slow:      420ms;
+$dur-cinematic: 720ms;
+$ease-out:       cubic-bezier(0.16, 1, 0.3, 1);
+$ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+
+// Layout
+$header-height: 72px;
+$footer-height: 128px;
+
+// Sass maps — programmatic access (e.g. generating utility classes in task-2).
+$colors: (
+  "bg-void":   $color-bg-void,
+  "bg":        $color-bg,
+  "surface":   $color-surface,
+  "surface-2": $color-surface-2,
+  "surface-3": $color-surface-3,
+  "fg":        $color-fg,
+  "fg-muted":  $color-fg-muted,
+  "fg-subtle": $color-fg-subtle,
+  "border":    $color-border,
+  "accent":    $color-accent,
+  "accent-cool": $color-accent-cool,
+  "success":   $color-success,
+  "warn":      $color-warn,
+  "danger":    $color-danger,
+);
+
+$space: (
+  "2xs": $space-2xs,
+  "xs":  $space-xs,
+  "sm":  $space-sm,
+  "md":  $space-md,
+  "lg":  $space-lg,
+  "xl":  $space-xl,
+  "2xl": $space-2xl,
+  "3xl": $space-3xl,
+  "4xl": $space-4xl,
+);

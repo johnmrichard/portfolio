@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "workspacePath": "/Users/john.richard/Documents/personal/portfolio-rebuild/portfolio",
+  "createdAt": "2026-08-12T16:26:52.559Z",
+  "updatedAt": "2026-08-14T20:41:02.133Z",
+  "stats": {
+    "documentCount": 12,
+    "chunkCount": 73,
+    "totalTokens": 11723,
+    "embeddingDimension": 0,
+    "lastEmbeddingModel": ""
+  },
+  "settings": {
+    "enabled": true,
+    "autoSummarizeThreshold": 10000,
+    "autoSummarizeOnTaskComplete": true,
+    "summaryTargetTokens": 2000,
+    "maxChunksPerQuery": 5,
+    "checklistEnabled": true,
+    "autoAddTasksToChecklist": true
+  }
+}

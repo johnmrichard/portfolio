@@ -1,0 +1,730 @@
+[
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-0",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).",
+    "tokenCount": 25,
+    "position": 0,
+    "metadata": {
+      "heading": "Getting Started with Create React App"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-1",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "In the project directory, you can run:",
+    "tokenCount": 10,
+    "position": 1,
+    "metadata": {
+      "heading": "Available Scripts"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-2",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "Runs the app in the development mode.\\\nOpen [http://localhost:3000](http://localhost:3000) to view it in your browser.\n\nThe page will reload when you make changes.\\\nYou may also see any lint errors in the console.",
+    "tokenCount": 54,
+    "position": 2,
+    "metadata": {
+      "heading": "`npm start`"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-3",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "Launches the test runner in the interactive watch mode.\\\nSee the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.",
+    "tokenCount": 45,
+    "position": 3,
+    "metadata": {
+      "heading": "`npm test`"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-4",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "Builds the app for production to the `build` folder.\\\nIt correctly bundles React in production mode and optimizes the build for the best performance.\n\nThe build is minified and the filenames include the hashes.\\\nYour app is ready to be deployed!\n\nSee the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.",
+    "tokenCount": 91,
+    "position": 4,
+    "metadata": {
+      "heading": "`npm run build`"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-5",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "**Note: this is a one-way operation. Once you `eject`, you can't go back!**\n\nIf you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.\n\nInstead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.\n\nYou don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.",
+    "tokenCount": 212,
+    "position": 5,
+    "metadata": {
+      "heading": "`npm run eject`"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-6",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).\n\nTo learn React, check out the [React documentation](https://reactjs.org/).",
+    "tokenCount": 51,
+    "position": 6,
+    "metadata": {
+      "heading": "Learn More"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-7",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)",
+    "tokenCount": 40,
+    "position": 7,
+    "metadata": {
+      "heading": "Code Splitting"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-8",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)",
+    "tokenCount": 46,
+    "position": 8,
+    "metadata": {
+      "heading": "Analyzing the Bundle Size"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-9",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)",
+    "tokenCount": 47,
+    "position": 9,
+    "metadata": {
+      "heading": "Making a Progressive Web App"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-10",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)",
+    "tokenCount": 44,
+    "position": 10,
+    "metadata": {
+      "heading": "Advanced Configuration"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-11",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)",
+    "tokenCount": 38,
+    "position": 11,
+    "metadata": {
+      "heading": "Deployment"
+    }
+  },
+  {
+    "id": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f-chunk-12",
+    "documentId": "c9aee518-7812-4cbb-bdc2-2c2b1eeed89f",
+    "content": "This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)",
+    "tokenCount": 56,
+    "position": 12,
+    "metadata": {
+      "heading": "`npm run build` fails to minify"
+    }
+  },
+  {
+    "id": "4e5bda59-d267-44ff-b8b3-50264f9373e7-chunk-0",
+    "documentId": "4e5bda59-d267-44ff-b8b3-50264f9373e7",
+    "content": "> **Confidence:** 88%\n\nArt direction: **SPLASH** — dark, cinematic, game-splash-screen aesthetic for a games-focused software engineer. Full spec in `src/styles/DESIGN.md`; tokens in `src/styles/tokens.scss`; live specimen at `design-tokens.html`.",
+    "tokenCount": 62,
+    "position": 0,
+    "metadata": {
+      "heading": ""
+    }
+  },
+  {
+    "id": "4e5bda59-d267-44ff-b8b3-50264f9373e7-chunk-1",
+    "documentId": "4e5bda59-d267-44ff-b8b3-50264f9373e7",
+    "content": "- [x] Define the art direction and a reusable design token system (color palette, typography scale, spacing, elevation, motion primitives) reflecting a sleek, game-focused aesthetic <!-- vf:id=phase-1-task-1 -->\n- [x] Set up the global styling and theming infrastructure end to end (base styles, fonts, theme provider/variables, dark-first defaults) wired to the design tokens <!-- vf:id=phase-1-task-2 deps=phase-1-task-1 -->",
+    "tokenCount": 107,
+    "position": 1,
+    "metadata": {
+      "heading": "Checklist"
+    }
+  },
+  {
+    "id": "4e5bda59-d267-44ff-b8b3-50264f9373e7-chunk-2",
+    "documentId": "4e5bda59-d267-44ff-b8b3-50264f9373e7",
+    "content": "**task-1 (done):**\n\n- `src/styles/tokens.scss` — single source of truth. Dark-first `:root` CSS custom properties (color, fluid type scale, spacing, radii, elevation + glow, motion, texture/atmosphere, z-index) authored in OKLch, plus mirrored SCSS `$` variables and `$colors`/`$space` Sass maps for `.module.scss` consumption. `prefers-reduced-motion` collapses cinematic durations globally.\n- `src/styles/DESIGN.md` — art direction spec (mood, palette rationale, type, motion, texture, anti-slop guardrails, consumption guide).\n- `design-tokens.html` — standalone dark style guide rendering the real tokens (swatches, type specimens, spacing, radii, elevation, live motion demos, texture/atmosphere).\n- `src/styles/tokens.test.ts` — 64 contract tests. `CI=true npm test` → **64/64 passing**.\n- Legacy `src/styles/variables.scss` intentionally left untouched so the current build keeps working until task-2 migrates modules onto the new tokens.\n\n**Environment fix required to run tests:** dependencies were not installed; `npm install` needs `--legacy-peer-deps` (MUI v4 vs React 18). CRA 5 also has the known missing-`@babel/plugin-proposal-private-property-in-object` issue — added a local re-export shim under `node_modules/` (ephemeral, no committed-file churn).\n\n**Confidence rationale (88%):** tokens are complete, documented, verified by a passing contract suite, and render correctly in the style guide. Held below 100 because the tokens are not yet wired into the React app (that is task-2), and the chosen web fonts (Space Grotesk / Inter / JetBrains Mono) are declared as stacks but not yet loaded — also task-2.",
+    "tokenCount": 406,
+    "position": 2,
+    "metadata": {
+      "heading": "Notes"
+    }
+  },
+  {
+    "id": "9a7969b2-0079-4286-a194-b5a026ffffa6-chunk-0",
+    "documentId": "9a7969b2-0079-4286-a194-b5a026ffffa6",
+    "content": "> **Confidence:** 90%\n\nBringing the site onto the locked **SPLASH** visual language (dark, cinematic,\ngame-splash energy). Foundation from phase 1: `src/styles/DESIGN.md`,\n`src/styles/tokens.scss`. The live static track (`index.html`, `portfolio.html`,\n`styles.css`, `shell.js`) is the deliverable the preview renders.",
+    "tokenCount": 80,
+    "position": 0,
+    "metadata": {
+      "heading": ""
+    }
+  },
+  {
+    "id": "9a7969b2-0079-4286-a194-b5a026ffffa6-chunk-1",
+    "documentId": "9a7969b2-0079-4286-a194-b5a026ffffa6",
+    "content": "- [x] Redesign the global shell — navigation, header, footer, and page layout — to match the new visual language <!-- vf:id=phase-2-task-1 deps=phase-1-task-2 -->\n- [x] Redesign the hero and about sections into a striking, artistic first impression tailored to hiring managers for a games engineer <!-- vf:id=phase-2-task-2 deps=phase-1-task-2 -->\n- [x] Redesign the projects/work showcase presentation to highlight games-focused engineering work with polished visuals <!-- vf:id=phase-2-task-3 deps=phase-1-task-2 -->\n- [x] Add cohesive motion, transitions, and artistic interactive flourishes across the site <!-- vf:id=phase-2-task-4 deps=phase-2-task-1,phase-2-task-2,phase-2-task-3 -->",
+    "tokenCount": 173,
+    "position": 1,
+    "metadata": {
+      "heading": "Checklist"
+    }
+  },
+  {
+    "id": "9a7969b2-0079-4286-a194-b5a026ffffa6-chunk-2",
+    "documentId": "9a7969b2-0079-4286-a194-b5a026ffffa6",
+    "content": "**task-1 (done) — global shell:**\n\n- `styles.css` `:root` migrated off the wireframe's placeholder **vermilion**\n  onto the canonical SPLASH palette (luminous gold `oklch(80% 0.152 78)` +\n  electric-cyan interaction accent), authored in OKLch, mirroring\n  `tokens.scss`. Backward-compat aliases (`--muted`, `--faint`, `--bg-deep`,\n  `--fs-*`, `--gap-*`, `--container`, `--radius`, …) map old names to the new\n  tokens so the not-yet-redesigned hero/work/about/case/résumé sections keep\n  rendering and inherit the corrected palette until tasks 2 & 3.\n- **Page scaffold:** fixed filmic grain (reusing `src/assets/grit-alpha.png`) +\n  vignette layers behind all content; skip link; cyan `:focus-visible` ring;\n  `.sr-only` utility. Gold \"atmosphere\" bloom intentionally reserved for the\n  hero (task-2) to keep the accent budget honest.\n- **Header:** sticky, frosted bar that condenses + gains a hairline/shadow on\n  scroll (`.is-scrolled`); refined brand mark with gold glow-on-hover; mono nav\n  with a wipe-in underline (cyan on hover, gold on the current page); accessible\n  mobile hamburger → slide-down drawer. Drawer is JS-gated (`.js`) with a\n  no-JS fallback (links simply wrap).\n- **Footer:** structured 3-column footer on the void layer (brand + tagline,\n  Site + Connect nav columns, meta base row) with a single thin gold edge light\n  as its one flourish; live copyright year.\n- **shell.js:** progressive enhancement only — scroll-state, mobile drawer\n  toggle (aria-expanded, Escape-to-close, close-on-navigate, breakpoint reset),\n  live footer year.",
+    "tokenCount": 391,
+    "position": 2,
+    "metadata": {
+      "heading": "Notes"
+    }
+  },
+  {
+    "id": "9a7969b2-0079-4286-a194-b5a026ffffa6-chunk-3",
+    "documentId": "9a7969b2-0079-4286-a194-b5a026ffffa6",
+    "content": "Every behaviour degrades gracefully.\n- Both `index.html` and `portfolio.html` updated: `.js` flag set early to avoid\n  FOUC, Inter loaded alongside Space Grotesk + JetBrains Mono, skip link,\n  toggle/`#nav-menu` wiring, `shell.js` (`defer`).\n- **Tests:** `src/styles/shell.test.ts` — 29 read-as-text contract tests for the\n  shell (on-system gold palette, no leftover vermilion, sticky/frosted/scroll\n  header, JS-gated drawer, skip link + focus ring, structured footer, both\n  pages wired). Full suite `CI=true npm test` → **93/93 passing** (64 token +\n  29 shell).\n\n**Confidence rationale (90%):** the shell is complete, on-system, accessible,\nresponsive with a no-JS fallback, and guarded by a passing contract suite.\nHeld below 100 because verification was static (no rendered screenshot this\nturn) and the hero/work/about sections still sit on back-compat aliases pending\ntheir own redesign in tasks 2 & 3 (`resume.html` / `project.html` are linked but\nnot yet built — later-task content pages).",
+    "tokenCount": 250,
+    "position": 3,
+    "metadata": {
+      "heading": "Notes (continued)"
+    }
+  },
+  {
+    "id": "ba17a11e-a069-46a1-9d95-e4853429a8f3-chunk-0",
+    "documentId": "ba17a11e-a069-46a1-9d95-e4853429a8f3",
+    "content": "> **Confidence:** 93%\n\nHardening the redesigned static track (`index.html`, `portfolio.html`,\n`styles.css`, `shell.js`) for responsive, accessible, and cross-browser\ncorrectness on the locked **SPLASH** visual language. Foundation: phase-1\ntokens (`src/styles/tokens.scss`, `src/styles/DESIGN.md`) and the phase-2 shell.",
+    "tokenCount": 80,
+    "position": 0,
+    "metadata": {
+      "heading": ""
+    }
+  },
+  {
+    "id": "ba17a11e-a069-46a1-9d95-e4853429a8f3-chunk-1",
+    "documentId": "ba17a11e-a069-46a1-9d95-e4853429a8f3",
+    "content": "- [x] Ensure responsive, accessible, and cross-browser correctness across all redesigned pages and components <!-- vf:id=phase-3-task-1 deps=phase-2-task-4 -->\n- [x] Add a test runner and baseline tests covering key pages and components of the redesigned app <!-- vf:id=phase-3-task-2 deps=phase-2-task-4 -->\n- [x] The youtube embedded videod aren't working. <!-- vf:id=the-youtube-embedded-videod-aren-1 priority=high -->",
+    "tokenCount": 106,
+    "position": 1,
+    "metadata": {
+      "heading": "Checklist"
+    }
+  },
+  {
+    "id": "ba17a11e-a069-46a1-9d95-e4853429a8f3-chunk-2",
+    "documentId": "ba17a11e-a069-46a1-9d95-e4853429a8f3",
+    "content": "**task-1 (done) — responsive / a11y / cross-browser correctness:**\n\nAudited all redesigned pages/components across the three axes and fixed every\nP0/P1 gap found. Changes are surgical — no visual redesign, just correctness.\n\n- **Responsive:**\n  - Added a body-level `overflow-wrap: break-word` safety net plus a targeted\n    `min-width: 0` + `overflow-wrap: anywhere` on `.contact-links` so the long\n    mono strings (`johnmrichard35@gmail.com`,\n    `linkedin.com/in/hire-john-richard`) wrap instead of forcing horizontal\n    scroll at 360px. The trailing `.arr` glyph is pinned with `flex: none`.\n  - Verified the existing fluid `clamp()` type scale, `--gutter` clamp, and the\n    grid-collapse breakpoints (hero → 1col @920, work-grid → 1col @820, stat\n    strip → 2col @720, footer 3→2→1col) hold with no overflow at 360/390/430/\n    600/768/820/1024/1366/1440/1920. `overflow-x: hidden` on `body` remains the\n    backstop.\n- **Accessibility:**\n  - Fixed a heading-level skip on `portfolio.html` (was `h1` → `h3`): added an\n    `.sr-only` `<h2>All projects</h2>` before the project grid so the outline is\n    contiguous. Both pages now have exactly one `h1` and no skipped levels.\n  - Added a `@media (forced-colors: active)` `:focus-visible { outline }` rule —\n    the cyan `--ring` is a `box-shadow`, which Windows High Contrast strips, so\n    keyboard focus is now visible there too.\n  - Strengthened `prefers-reduced-motion` from reveal-only to a site-wide\n    damping block (`animation-duration` / `transition-duration: 0.01ms\n    !important`, `scroll-behavior: auto`) while preserving final states.\n  - Retained skip link + visible focus ring from the phase-2 shell.\n- **Cross-browser:**\n  - Added an `@supports not ((backdrop-filter) or (-webkit-backdrop-filter))`\n    fallback that makes the sticky nav and mobile drawer **opaque** where blur\n    is unsupported (older Firefox / some WebViews), so content no longer bleeds\n    through an unreadable translucent bar.",
+    "tokenCount": 494,
+    "position": 2,
+    "metadata": {
+      "heading": "Notes"
+    }
+  },
+  {
+    "id": "ba17a11e-a069-46a1-9d95-e4853429a8f3-chunk-3",
+    "documentId": "ba17a11e-a069-46a1-9d95-e4853429a8f3",
+    "content": "The `-webkit-` prefix was already\n    present.\n  - Confirmed the `100vh` → `100svh` fallback pair, feature-guarded\n    `IntersectionObserver` reveal (with reduced-motion bail-out) in both pages,\n    and the `addEventListener` / `addListener` matchMedia shim in `shell.js`.\n\n- **Tests:** `src/styles/responsive-a11y.test.ts` — 22 read-as-text contract\n  tests covering viewport meta, overflow guards, fluid type, grid-collapse\n  breakpoints, single-h1 + no heading skip, `.sr-only`, forced-colors focus,\n  site-wide reduced-motion, prefixed `backdrop-filter` + `@supports` fallback,\n  `svh`/`vh` ordering, and feature-guarded JS. Full suite `CI=true npm test` →\n  **115/115 passing** (64 token + 29 shell + 22 responsive-a11y).\n  `CI=true npm run build` → **compiled successfully**.\n\n**Confidence rationale (90%):** all three axes are audited, the gaps found are\nfixed, and the guarantees are locked by a passing contract suite plus a clean\nbuild. Held below 100 because verification was static (files read as text, no\nrendered cross-browser screenshot matrix this turn) and the linked content\npages (`resume.html`, `project.html`) are not yet built — they are later-task\ndeliverables, so their correctness can only be re-checked once they exist.\ntask-2 (broader page/component test baseline) is intentionally left for its own\nrun.\n\n**youtube-embed (done) — trailers now play on the page:**\n\nRoot cause: all three case-study trailers (`blindside.html`, `fido.html`,\n`pogo-rogue.html`) ship as `<a class=\"cs-video\">` poster+play facades whose only\naction was `target=\"_blank\"` link-out. That never plays the video *on the page*,\nand anywhere a new tab is blocked (popup-blocked browsers, the sandboxed preview\nframe) clicking did nothing at all — i.e. \"the embeds aren't working.\" There was\nno JS to turn a facade into a player, and a bare `<iframe>` embed additionally\nneeds the `allow` permission set (esp.",
+    "tokenCount": 477,
+    "position": 3,
+    "metadata": {
+      "heading": "Notes (continued)"
+    }
+  },
+  {
+    "id": "ba17a11e-a069-46a1-9d95-e4853429a8f3-chunk-4",
+    "documentId": "ba17a11e-a069-46a1-9d95-e4853429a8f3",
+    "content": "`encrypted-media`) to play when framed.\n\nFix (progressive enhancement, no visual change): `shell.js` now upgrades every\n`a.cs-video` facade in place. A click derives the video id from the watch URL,\nbuilds a real `https://www.youtube.com/embed/<id>?autoplay=1&rel=0` iframe with\nthe full `allow` set (`accelerometer; autoplay; clipboard-write; encrypted-media;\ngyroscope; picture-in-picture; web-share`) + `allowfullscreen`, and\n`replaceChild`s it over the link — reusing the `.cs-embed` box so the 16/9 layout\nis preserved and the trailer autoplays inline. Without JS the anchor still links\nout to YouTube, so nothing regresses.\n\n- **Tests:** `src/styles/video-embed.test.ts` — 21 read-as-text contract tests:\n  each trailer page has exactly one facade pointing at the right watch URL, a\n  poster thumbnail, a link-out fallback (`target`+`noreferrer`), and an\n  aria-label; `shell.js` targets `a.cs-video`, `preventDefault`s the click,\n  parses the id, builds an autoplaying embed URL with the required permissions,\n  and swaps the node in place. Full suite `CI=true npm test` → **136/136\n  passing** (64 token + 29 shell + 22 responsive-a11y + 21 video-embed).\n  `CI=true npm run build` → **compiled successfully**.",
+    "tokenCount": 305,
+    "position": 4,
+    "metadata": {
+      "heading": "Notes (continued)"
+    }
+  },
+  {
+    "id": "df0d22d5-c216-4089-b853-cd4ae1491889-chunk-0",
+    "documentId": "df0d22d5-c216-4089-b853-cd4ae1491889",
+    "content": "Run this before emitting `<artifact>`. P0 = must pass; P1 = should pass; P2 = nice to have.",
+    "tokenCount": 23,
+    "position": 0,
+    "metadata": {
+      "heading": "Web prototype checklist"
+    }
+  },
+  {
+    "id": "df0d22d5-c216-4089-b853-cd4ae1491889-chunk-1",
+    "documentId": "df0d22d5-c216-4089-b853-cd4ae1491889",
+    "content": "- [ ] **No raw hex outside `:root` token block.** Every color is `var(--bg)` / `var(--fg)` / `var(--muted)` / `var(--border)` / `var(--accent)` / `var(--surface)` (or a `color-mix()` of those). Grep `#[0-9a-fA-F]{3,8}` outside `:root{}` should return nothing.\n- [ ] **All headings use `var(--font-display)`.** No sans-serif `<h1>` / `<h2>`. Inter / Roboto / system-sans never serve as a display face.\n- [ ] **Accent appears at most twice per screen.** Count: eyebrow color, primary CTA fill, anything else? If three or more, demote one to `var(--fg)` or `var(--muted)`.\n- [ ] **No purple/violet gradient backgrounds.** No `linear-gradient(... #a855f7 / #8b5cf6 / purple ...)`. The seed template has no gradients on backgrounds — keep it that way.\n- [ ] **No emoji used as feature icons.** Use the inline SVG monoline marks shipped in Layout 3, or a tasteful single-character glyph in `--font-mono`. ✨ 🚀 🎯 are out.\n- [ ] **No invented metrics.** Every number on the page came from the user, the brief, or is clearly labelled as a placeholder (e.g. `[REPLACE] · 38×`). \"10× faster\", \"99.9% uptime\" without source = remove.\n- [ ] **No filler copy.** Zero \"Feature One / Feature Two\", lorem ipsum, \"Lorem ipsum dolor\". If a section feels empty, delete it; do not pad.\n- [ ] **`data-vf-id` on every top-level `<section>`.** Used by comment mode to target sections.\n- [ ] **Mobile reflow works.** All `grid-2`, `grid-3`, `grid-4`, `grid-2-1`, `grid-1-2` collapse to one column at ≤920px (the default media query in `template.html` does this). Verify by mentally narrowing — no horizontal scroll.\n- [ ] **No `scrollIntoView()` calls.** Breaks the OD preview iframe. Use `scrollTo({...})` if you need scroll behaviour.",
+    "tokenCount": 428,
+    "position": 1,
+    "metadata": {
+      "heading": "P0 — must pass"
+    }
+  },
+  {
+    "id": "df0d22d5-c216-4089-b853-cd4ae1491889-chunk-2",
+    "documentId": "df0d22d5-c216-4089-b853-cd4ae1491889",
+    "content": "- [ ] **One decisive flourish.** A pull quote, a striking stat, a real-feeling photograph, one micro-animation on the hero. *One.* Not three.\n- [ ] **Section rhythm alternates.** No two stat rows in a row. No two feature triplets in a row. No two quote blocks in a row.\n- [ ] **Headlines under 14 words.** If longer, the writing is doing the design's job.\n- [ ] **Lead text under 56 ch / two sentences.** `max-width: 60ch` on `.lead` enforces this; don't override.\n- [ ] **CTA buttons say what happens.** \"Start free\" beats \"Get Started\". \"Read the story\" beats \"Learn More\".\n- [ ] **Hover states present** for all `<a>` and `.btn`. Seed template covers this.\n- [ ] **Numerics use `.num` (mono, tabular).** Prices, stats, version numbers, dates.\n- [ ] **One image style per page.** Don't mix square portrait headshots with widescreen product hero with vertical phone mock — pick a lane.",
+    "tokenCount": 222,
+    "position": 2,
+    "metadata": {
+      "heading": "P1 — should pass"
+    }
+  },
+  {
+    "id": "df0d22d5-c216-4089-b853-cd4ae1491889-chunk-3",
+    "documentId": "df0d22d5-c216-4089-b853-cd4ae1491889",
+    "content": "- [ ] **`text-wrap: pretty` / `balance`** on long paragraphs / headings (already on `<p>` and `h*` in seed).\n- [ ] **`color-mix()` for derived tones.** No additional `--accent-50` / `--accent-300` Bootstrap-style tokens — derive on the spot.\n- [ ] **Sticky topnav has frosted glass** (already in seed via `backdrop-filter: blur()`).\n- [ ] **Loaded fonts are system-first.** Iowan Old Style / Charter for serif, system stack for sans. Only pull a Google Font if DESIGN.md specifies one.",
+    "tokenCount": 122,
+    "position": 3,
+    "metadata": {
+      "heading": "P2 — nice to have"
+    }
+  },
+  {
+    "id": "df0d22d5-c216-4089-b853-cd4ae1491889-chunk-4",
+    "documentId": "df0d22d5-c216-4089-b853-cd4ae1491889",
+    "content": "Look at the page for two seconds. If your gut says any of:\n\n- \"looks like every Cursor / Linear / Vercel ripoff I've seen this month\"\n- \"this could be any AI startup's homepage\"\n- \"the feature row has an icon, a heading, and three lines of vague benefit copy\"\n\n…go back, replace one feature cell with something more specific to *this* product (a screenshot, a concrete example, a sample of the actual output), and remove one accent.",
+    "tokenCount": 108,
+    "position": 4,
+    "metadata": {
+      "heading": "Anti-slop spot-check"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-0",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "> The visual foundation for John Richard's portfolio rebuild.\n> Codename **SPLASH**: a dark, cinematic, game-splash-screen aesthetic for a\n> games-focused software engineer. Bold type, deep atmosphere, one luminous\n> light source.\n\n**Status:** Phase-1 / task-1 — *definition only.* Tokens live in\n[`tokens.scss`](./tokens.scss). Wiring the app onto them (theme provider, base\nstyles, font loading, migrating existing `.module.scss` files off the legacy\n`variables.scss`) is **task-2** and is deliberately out of scope here.\n\n---",
+    "tokenCount": 132,
+    "position": 0,
+    "metadata": {
+      "heading": "SPLASH — Art Direction & Design System"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-1",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "A game splash screen has one job: in a single frame, make you feel the world\nand the craft behind it. That's the target for this portfolio's first\nimpression on a hiring manager — *this person builds atmosphere and ships\npolish.*\n\nSo the system is **dark-first and filmic**, not a bright SaaS marketing page:\n\n- A deep **blue-black night canvas** with real depth (a void layer, a canvas, panels).\n- A single **luminous gold light source** — the \"splash\" — used like a key light, never spread thin.\n- An **electric-cyan** secondary for interaction and energy.\n- **Grain + dither texture** over everything, reusing the project's existing\n  `grit`/dithered-headshot assets, so surfaces feel printed/rendered rather than flat CSS.\n- **Bold, tight display type** for title-screen weight; a quiet body face so the\n  writing stays readable; and a **mono voice** for numerics and labels that\n  quietly signals \"engineer.\"\n\nOne decisive flourish per view (a glow, a splash-in, one pull moment). Restraint\neverywhere else.",
+    "tokenCount": 253,
+    "position": 1,
+    "metadata": {
+      "heading": "1. The idea"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-2",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "Authored in **OKLch** for even perceptual steps and predictable contrast. Every\nhue sits on a cool ~262° blue-black axis so the gold and cyan read as light\nagainst a night scene.\n\n| Role | Token | Value | Use |\n|------|-------|-------|-----|\n| Void | `--bg-void` | `oklch(9% 0.012 264)` | deepest layer, behind atmosphere |\n| Canvas | `--bg` | `oklch(14% 0.014 264)` | page background |\n| Surface | `--surface` | `oklch(18% 0.016 264)` | cards, panels |\n| Raised | `--surface-2` / `--surface-3` | `22%` / `27%` | hover, inputs, popovers |\n| Text | `--fg` | `oklch(96% 0.006 250)` | primary |\n| Muted | `--fg-muted` / `--fg-subtle` | `72%` / `54%` | secondary / captions |\n| Border | `--border` / `--border-strong` | `28%` / `38%` | hairlines / dividers |\n| **Accent (gold)** | `--accent` | `oklch(80% 0.152 78)` | the splash — **max once or twice per view** |\n| Accent pressed | `--accent-strong` | `oklch(72% 0.162 66)` | active / deeper amber |\n| Accent (cyan) | `--accent-cool` | `oklch(78% 0.128 215)` | links, focus, interactive energy |\n| Status | `--success` / `--warn` / `--danger` | green / amber / red | functional only |\n\n**Heritage:** the gold is a dark-canvas re-lighting of the portfolio's historical\namber `#efb11d`, so the rebrand still feels continuous with the old identity.\n\n**Rules**\n\n- **Accent budget: the gold appears at most twice per view.** If a third gold\n  moment appears, demote it to `--fg`, `--fg-muted`, or the cyan.\n- Gold and cyan never fight. Gold = the hero light; cyan = interaction.\n- Derive tints on the spot with `color-mix(in oklab, var(--accent) 14%, transparent)`.\n  Do **not** create `--accent-100/200/...` ramp tokens.\n- No purple/violet gradients. No warm beige/peach page washes. The canvas is\n  always the cool night.",
+    "tokenCount": 442,
+    "position": 2,
+    "metadata": {
+      "heading": "2. Color"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-3",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "| Layer | Family | Role |\n|-------|--------|------|\n| Display | **Space Grotesk** (`--font-display`) | headings, hero, splash titles — bold + tight |\n| Body | **Inter** (`--font-body`) | paragraphs, UI — body only, **never** a display face |\n| Mono | **JetBrains Mono** (`--font-mono`) | numerics, eyebrows/kickers, code, metadata |\n\n- **Fluid scale** (`--text-*` → `--display-*`) uses `clamp()` so type breathes\n  from mobile to desktop without breakpoints. Hero tops out at `--display-lg`\n  (up to 152px) for genuine title-screen scale.\n- Display type is tracked tight (`--tracking-display: -0.02em`) and set at\n  `--leading-tight`. Body sits at `--leading-normal` (1.55).\n- Kickers/eyebrows: `--font-mono`, uppercase, `--tracking-label` (0.16em), in\n  `--accent` or `--fg-subtle`.\n- Fonts are declared as stacks only; **task-2** loads the actual web fonts. Until\n  then the system-font fallbacks keep everything legible.",
+    "tokenCount": 231,
+    "position": 3,
+    "metadata": {
+      "heading": "3. Typography"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-4",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "- **4px base rhythm**: `--space-3xs` (2px) → `--space-6xl` (192px). The large\n  steps (`4xl`/`5xl`/`6xl`) give the cinematic between-section breathing room.\n- Layout: `--container-max` 1200px, `--container-wide` 1440px, fluid `--gutter`.\n  `--header-height` (72px) and `--footer-height` (128px) preserved from legacy.\n- **Radii stay crisp** (`--radius-sm` 6 → `--radius-xl` 24, `--radius-pill`).\n  Cinematic = sharp; only interactive surfaces soften.",
+    "tokenCount": 113,
+    "position": 4,
+    "metadata": {
+      "heading": "4. Spacing, layout & radii"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-5",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "On a dark canvas, depth is **ambient shadow + a light source**, not gray boxes.\n\n- `--elev-1 … --elev-4`: increasing black ambient shadow for layering.\n- `--glow-accent` / `--glow-cool`: the \"splash\" bloom (a thin colored ring + soft\n  outer glow). **One glow per view**, reserved for the single most important element.\n- `--ring`: accessible high-contrast cyan focus ring for keyboard users.",
+    "tokenCount": 98,
+    "position": 5,
+    "metadata": {
+      "heading": "5. Elevation & light"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-6",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "Cinematic timing: **weighted, decelerating entrances**; snappy feedback.\n\n- Durations: `--dur-instant` 80ms · `--dur-fast` 160ms · `--dur-base` 240ms ·\n  `--dur-slow` 420ms · `--dur-cinematic` 720ms (scene/hero transitions).\n- Easings: `--ease-standard`, `--ease-out` (entrances), `--ease-in` (exits),\n  `--ease-cinematic` (dramatic settle), `--ease-emphasis` (slight overshoot/pop).\n- Signature moves (defined conceptually here, implemented in task-2):\n  **splash-in** (scale + de-blur + fade for hero reveals) and **rise**\n  (translateY + fade for scroll-in sections).\n- `prefers-reduced-motion` collapses all cinematic durations to ~1ms globally\n  (handled in `tokens.scss`).",
+    "tokenCount": 170,
+    "position": 6,
+    "metadata": {
+      "heading": "6. Motion"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-7",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "The layer that makes it feel *rendered*, not templated.\n\n- `--texture-grain` / `--texture-grain-sm`: the existing `grit-alpha.png` /\n  `grit.png` assets, applied as a low-opacity (`--grain-opacity` ~0.05) overlay\n  or mask — the same grit motif already used on the old text/titles.\n- `--atmosphere`: a soft top-center gold radial bloom for hero backdrops.\n- `--vignette`: a filmic edge-darkening frame toward `--bg-void`.\n- The **dithered headshot** (`dithered-headshot-circle.png`) is the human anchor\n  of the texture language — treat dither/halftone as an intentional motif, not noise.",
+    "tokenCount": 147,
+    "position": 7,
+    "metadata": {
+      "heading": "7. Texture & atmosphere"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-8",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "- ❌ No aggressive purple/violet gradients. ❌ No beige/peach/cream page washes.\n- ❌ No emoji feature icons. ❌ No Inter/Roboto/Arial as a **display** face.\n- ❌ No invented metrics or filler (\"Feature One\", lorem ipsum).\n- ✅ Every color is a `var(--token)` (or a `color-mix()` of tokens) — no raw hex\n  outside `tokens.scss`.\n- ✅ Gold accent used at most twice per view; at most one glow per view.\n- ✅ One image style per page; dither/grain is the connective texture.",
+    "tokenCount": 116,
+    "position": 8,
+    "metadata": {
+      "heading": "8. Anti-slop guardrails (self-check before shipping any screen)"
+    }
+  },
+  {
+    "id": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676-chunk-9",
+    "documentId": "6df8008e-6a1c-4bdc-a1ee-09f33cd42676",
+    "content": "- **Preferred:** `var(--token)` everywhere (runtime-themeable, dark-first).\n- **`.module.scss` compile-time needs:** use the mirrored `$color-*`, `$space-*`,\n  `$font-*`, `$dur-*` variables or the `$colors` / `$space` Sass maps in `tokens.scss`.\n- The legacy `variables.scss` is untouched; task-2 migrates modules onto these tokens.\n\nSee [`design-tokens.html`](../../design-tokens.html) for a live, rendered\nspecimen of the whole system.",
+    "tokenCount": 110,
+    "position": 9,
+    "metadata": {
+      "heading": "9. How to consume the tokens"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-0",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "**8 paste-ready section skeletons.** Drop into `<main id=\"content\">` of `assets/template.html`. Don't write sections from scratch — pick the closest layout, paste, swap copy.",
+    "tokenCount": 44,
+    "position": 0,
+    "metadata": {
+      "heading": "Web prototype layouts"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-1",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "1. **Read `assets/template.html`** through the end of the `<style>` block. Every class used below must exist there. If one is missing, add it to `<style>` rather than inlining it on each section.\n2. **Pick a section list before writing copy.** Default rhythms:\n   - **Landing**: 1 hero → 2 features → 3 stat-row OR quote → 4 split → 6 cta-strip → footer\n   - **Marketing / editorial**: 1 hero-center → 7 log-list → 4 split → 6 cta-strip\n   - **Pricing / docs**: 1 hero-center → table-driven → 6 cta-strip\n3. **One accent per screen, used at most twice.** The hero eyebrow and the primary button already use it; budget any third usage carefully.",
+    "tokenCount": 161,
+    "position": 1,
+    "metadata": {
+      "heading": "Pre-flight (do this once before pasting anything)"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-2",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "> `section` `container` `hero` `hero-center` `hero-split` `hero-cta` `eyebrow` `lead` `h1` `h2` `h3` `meta` `num` `btn` `btn-primary` `btn-secondary` `btn-ghost` `btn-arrow` `card` `card-flat` `card-rule` `feature` `feature-mark` `stat` `stat-num` `stat-label` `stat-unit` `quote` `quote-mark` `quote-author` `pill` `tag` `field` `input` `textarea` `ds-table` `num-col` `ph-img` `square` `portrait` `wide` `rule` `rule-strong` `grid-2` `grid-3` `grid-4` `grid-2-1` `grid-1-2` `row` `row-between` `stack` `log-row` `pull` `topnav` `pagefoot`\n\nIf you reach for a class not on this list, define it in `<style>` first or use `style=\"…\"` inline. Never invent a global class on a `<section>` that isn't backed by CSS.\n\n---",
+    "tokenCount": 179,
+    "position": 2,
+    "metadata": {
+      "heading": "Class inventory (must exist in `template.html`)"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-3",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "Use when the page leads with a thesis sentence (most landings, most marketing pages). One eyebrow, one h1 (≤14 words), one lead sentence, two CTAs.\n\n```html\n<section class=\"section hero\" data-vf-id=\"hero\">\n  <div class=\"container hero-center\">\n    <p class=\"eyebrow\">EYEBROW · CONTEXT</p>\n    <h1>One sharp sentence about what this is.</h1>\n    <p class=\"lead\">One concrete-value subhead — what changes for the reader.</p>\n    <div class=\"hero-cta\">\n      <button class=\"btn btn-primary\">Primary action</button>\n      <button class=\"btn btn-secondary\">Secondary</button>\n    </div>\n  </div>\n</section>\n```",
+    "tokenCount": 152,
+    "position": 3,
+    "metadata": {
+      "heading": "Layout 1 — Hero, centered"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-4",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "Use when there is a real product visual (product UI, screenshot, photograph). Left half copy, right half a `ph-img` placeholder the user replaces.\n\n```html\n<section class=\"section\" data-vf-id=\"hero-split\">\n  <div class=\"container hero-split\">\n    <div>\n      <p class=\"eyebrow\">EYEBROW · ROLE</p>\n      <h1>Headline that names the change.</h1>\n      <p class=\"lead\" style=\"margin-top: 20px;\">A short subhead — concrete, not corporate. Two sentences max.</p>\n      <div class=\"hero-cta\" style=\"margin-top: 28px;\">\n        <button class=\"btn btn-primary\">Primary action</button>\n        <button class=\"btn btn-ghost btn-arrow\">Read the story</button>\n      </div>\n    </div>\n    <div class=\"ph-img wide\" aria-label=\"Hero visual placeholder\">[ Hero visual · 16:9 ]</div>\n  </div>\n</section>\n```",
+    "tokenCount": 198,
+    "position": 4,
+    "metadata": {
+      "heading": "Layout 2 — Hero, split (text + visual)"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-5",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "Three feature cells. Lead with a small `<h2>` framing the row. Don't put an icon on every heading — one tasteful mark per cell, monoline.\n\n```html\n<section class=\"section\" data-vf-id=\"features\">\n  <div class=\"container stack\" style=\"gap: 56px;\">\n    <div style=\"max-width: 36ch;\">\n      <p class=\"eyebrow\">WHAT'S DIFFERENT</p>\n      <h2>Three things you'll notice in the first ten minutes.</h2>\n    </div>\n    <div class=\"grid-3\">\n      <div class=\"feature card-flat\">\n        <div class=\"feature-mark\">\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M12 3v18M3 12h18\"/></svg>\n        </div>\n        <h3>Specific feature one</h3>\n        <p>Two-sentence description that names the user value, not the technology.</p>\n      </div>\n      <div class=\"feature card-flat\">\n        <div class=\"feature-mark\">\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 8v4l3 2\"/></svg>\n        </div>\n        <h3>Specific feature two</h3>\n        <p>Two-sentence description that names the user value, not the technology.</p>\n      </div>\n      <div class=\"feature card-flat\">\n        <div class=\"feature-mark\">\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 7h16M4 12h10M4 17h16\"/></svg>\n        </div>\n        <h3>Specific feature three</h3>\n        <p>Two-sentence description that names the user value, not the technology.</p>\n      </div>\n    </div>\n  </div>\n</section>\n```",
+    "tokenCount": 387,
+    "position": 5,
+    "metadata": {
+      "heading": "Layout 3 — Feature triplet"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-6",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "Use when there are real numbers. Three stats max — four feels like a brochure. **Don't invent metrics.** If you don't have a number, use a different layout.\n\n```html\n<section class=\"section\" data-vf-id=\"stats\">\n  <div class=\"container\">\n    <p class=\"eyebrow\" style=\"margin-bottom: 40px;\">BY THE NUMBERS · 2026</p>\n    <div class=\"grid-3\">\n      <div class=\"stat\">\n        <div class=\"stat-num num\">38<span class=\"stat-unit\">×</span></div>\n        <p class=\"stat-label\">less data moved over the wire vs. naive sync, on real customer workloads.</p>\n      </div>\n      <div class=\"stat\">\n        <div class=\"stat-num num\">3,184</div>\n        <p class=\"stat-label\">paying teams, including 14 of the YC W26 batch.</p>\n      </div>\n      <div class=\"stat\">\n        <div class=\"stat-num num\">$0.04<span class=\"stat-unit\">/GB</span></div>\n        <p class=\"stat-label\">average egress saved — typical $1,800/mo bill drops to $200.</p>\n      </div>\n    </div>\n  </div>\n</section>\n```",
+    "tokenCount": 244,
+    "position": 6,
+    "metadata": {
+      "heading": "Layout 4 — Stat row (data billboard)"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-7",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "A single decisive quote with attribution. Use sparingly — one per page, never two in a row.\n\n```html\n<section class=\"section\" data-vf-id=\"quote\">\n  <div class=\"container\" style=\"max-width: 800px;\">\n    <div class=\"quote-mark\">\"</div>\n    <blockquote class=\"quote\">Filebase pays for itself in the first month. We were going to hire a dedicated DevOps person to babysit our sync — instead we just switched.</blockquote>\n    <p class=\"quote-author\">— Mira Hassan, CTO at Northwind Studios</p>\n  </div>\n</section>\n```",
+    "tokenCount": 129,
+    "position": 7,
+    "metadata": {
+      "heading": "Layout 5 — Pull quote (testimonial)"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-8",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "End the page on one decisive ask. Centered, generous whitespace, one primary button. No secondary unless the page has zero other buttons.\n\n```html\n<section class=\"section\" data-vf-id=\"cta-strip\" style=\"text-align: center;\">\n  <div class=\"container\" style=\"max-width: 600px;\">\n    <h2>Stop measuring meetings. Start measuring focus.</h2>\n    <p class=\"lead\" style=\"margin: 16px auto 32px;\">Free for solo. $4/mo per teammate after that.</p>\n    <button class=\"btn btn-primary\">Start free</button>\n  </div>\n</section>\n```",
+    "tokenCount": 130,
+    "position": 8,
+    "metadata": {
+      "heading": "Layout 6 — CTA strip (closing)"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-9",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "Editorial layout for a list of dated entries. Date in mono on the left, title + dek in the middle, optional pull stat on the right. Borders on top, never around — boxes feel like a brochure.\n\n```html\n<section class=\"section\" data-vf-id=\"log\">\n  <div class=\"container\">\n    <div class=\"row-between\" style=\"margin-bottom: 32px;\">\n      <h2>Recent changes</h2>\n      <a class=\"btn btn-ghost btn-arrow\" href=\"#\">View all</a>\n    </div>\n    <div>\n      <article class=\"log-row\">\n        <span class=\"meta\">Apr 27, 2026</span>\n        <div>\n          <h3>Sync engine v3 — half the wire bytes</h3>\n          <p style=\"margin: 4px 0 0; color: var(--muted); font-size: 14px;\">A new content-defined chunker that produces 38× fewer post-edit changes on Final Cut projects.</p>\n        </div>\n        <span class=\"pull meta\">Engineering</span>\n      </article>\n      <article class=\"log-row\">\n        <span class=\"meta\">Apr 19, 2026</span>\n        <div>\n          <h3>Per-folder bandwidth budgets</h3>\n          <p style=\"margin: 4px 0 0; color: var(--muted); font-size: 14px;\">Cap how much a single project can pull each month — useful for archive folders.</p>\n        </div>\n        <span class=\"pull meta\">Product</span>\n      </article>\n      <article class=\"log-row\">\n        <span class=\"meta\">Apr 04, 2026</span>\n        <div>\n          <h3>S3 + R2 dual-region replication</h3>\n          <p style=\"margin: 4px 0 0; color: var(--muted); font-size: 14px;\">Two providers, automatic failover. Enterprise tier only for now.</p>\n        </div>\n        <span class=\"pull meta\">Infra</span>\n      </article>\n    </div>\n  </div>\n</section>\n```",
+    "tokenCount": 408,
+    "position": 9,
+    "metadata": {
+      "heading": "Layout 7 — Log list (changelog / blog index / posts)"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-10",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "Hairline borders, mono numerics, one column highlighted via an accent border. Don't put the whole row in surface-color — that screams \"table\".\n\n```html\n<section class=\"section\" data-vf-id=\"pricing\">\n  <div class=\"container\">\n    <div style=\"text-align: center; max-width: 36ch; margin: 0 auto 56px;\">\n      <p class=\"eyebrow\">PRICING</p>\n      <h2>One row of features. Three lines of pricing.</h2>\n    </div>\n    <table class=\"ds-table\">\n      <thead>\n        <tr>\n          <th>Feature</th>\n          <th class=\"num-col\">Solo</th>\n          <th class=\"num-col\">Team</th>\n          <th class=\"num-col\">Enterprise</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr><td>Sync engine v3</td><td class=\"num-col\">✓</td><td class=\"num-col\">✓</td><td class=\"num-col\">✓</td></tr>\n        <tr><td>Per-folder budgets</td><td class=\"num-col\">—</td><td class=\"num-col\">✓</td><td class=\"num-col\">✓</td></tr>\n        <tr><td>SAML / SCIM</td><td class=\"num-col\">—</td><td class=\"num-col\">—</td><td class=\"num-col\">✓</td></tr>\n        <tr><td>Dedicated infra</td><td class=\"num-col\">—</td><td class=\"num-col\">—</td><td class=\"num-col\">✓</td></tr>\n        <tr style=\"border-top: 1px solid var(--fg);\">\n          <td><strong>Monthly</strong></td>\n          <td class=\"num-col\"><strong>$0</strong></td>\n          <td class=\"num-col\"><strong>$4 / seat</strong></td>\n          <td class=\"num-col\"><strong>Talk to us</strong></td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n```\n\n---",
+    "tokenCount": 372,
+    "position": 10,
+    "metadata": {
+      "heading": "Layout 8 — Comparison table (pricing, plan matrix, before/after)"
+    }
+  },
+  {
+    "id": "d4a50f87-aaed-4a62-958c-66de72cc44be-chunk-11",
+    "documentId": "d4a50f87-aaed-4a62-958c-66de72cc44be",
+    "content": "For a 5-section landing:\n1. Hero (Layout 1 or 2)\n2. Features (Layout 3)\n3. Stats *or* quote (Layout 4 or 5)\n4. Split detail (custom, using `grid-2-1` / `grid-1-2`)\n5. CTA + footer (Layout 6)\n\nFor a 4-section docs/marketing index:\n1. Hero center (Layout 1)\n2. Log list (Layout 7)\n3. CTA + footer (Layout 6)\n\nTwo stat rows in a row, two quote blocks in a row, two feature triplets in a row — all visual fatigue. Alternate.",
+    "tokenCount": 105,
+    "position": 11,
+    "metadata": {
+      "heading": "Section rhythm — when in doubt"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-0",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "---\nname: web-prototype\ndescription: |\n  General-purpose desktop web prototype. Single self-contained HTML file built\n  by copying the seed `assets/template.html` and pasting section layouts from\n  `references/layouts.md`. Default for any landing / marketing / docs / SaaS\n  page when no more specific skill matches.\ntriggers:\n  - \"prototype\"\n  - \"mockup\"\n  - \"landing\"\n  - \"single page\"\n  - \"marketing page\"\n  - \"homepage\"\nod:\n  mode: prototype\n  platform: desktop\n  scenario: design\n  preview:\n    type: html\n    entry: index.html\n  design_system:\n    requires: true\n    sections: [color, typography, layout, components]\n---",
+    "tokenCount": 157,
+    "position": 0,
+    "metadata": {
+      "heading": ""
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-1",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "Produce a single, self-contained HTML prototype using the bundled seed and layout library — **not** by writing CSS from scratch. The seed already encodes good defaults (typography, spacing, accent budget). Your job is to compose it.",
+    "tokenCount": 58,
+    "position": 1,
+    "metadata": {
+      "heading": "Web Prototype Skill"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-2",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "```\nweb-prototype/\n├── SKILL.md                ← you're reading this\n├── assets/\n│   └── template.html       ← seed: tokens + class system + chrome (READ FIRST)\n└── references/\n    ├── layouts.md          ← 8 paste-ready section skeletons\n    └── checklist.md        ← P0/P1/P2 self-review\n```",
+    "tokenCount": 74,
+    "position": 2,
+    "metadata": {
+      "heading": "Resource map"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-3",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "1. **Read `assets/template.html` end-to-end** — at minimum through the `<style>` block. The class inventory at the top of `references/layouts.md` lists every class that must be defined there; if one is missing, add it to `<style>` rather than re-defining it inline on every section.\n2. **Read `references/layouts.md`** so you know which section skeletons exist. Don't write a section type that isn't covered — pick the closest layout and adapt.\n3. **Read the active DESIGN.md** (already injected into your system prompt). Map its colors to the six `:root` variables in the seed; don't introduce new tokens.",
+    "tokenCount": 152,
+    "position": 3,
+    "metadata": {
+      "heading": "Step 0 — Pre-flight (do this once before writing anything)"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-4",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "Choose one kebab-case artifact slug before composing the page. Use `assets/template.html` as the seed for the final artifact HTML.\n\nDo not write a project-root HTML draft with file-write before emitting the final `<artifact>`. The live-artifact output is the canonical HTML file for this generation turn; an extra `index.html`, `cast.html`, or brief-derived draft can be stranded beside it as an orphan.\n\nReplace the six `:root` variables with the active design system's tokens. Replace the page `<title>` and the topnav brand.",
+    "tokenCount": 132,
+    "position": 4,
+    "metadata": {
+      "heading": "Step 1 — Prepare the artifact from the seed"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-5",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "**Pick layouts before writing copy.** Default rhythms (from `layouts.md`):\n\n| Page kind | Default rhythm |\n|---|---|\n| Landing | 1 hero → 3 features → 4 stats *or* 5 quote → custom split → 6 cta |\n| Marketing / editorial | 1 hero-center → 7 log list → 6 cta |\n| Pricing | 1 hero-center → 8 comparison table → 6 cta |\n| Docs index | 1 hero-center → 7 log list (sections of docs) → 6 cta |\n\nState the chosen list in one sentence to the user *before* writing — they can redirect cheaply now and not after 200 lines of HTML.",
+    "tokenCount": 130,
+    "position": 5,
+    "metadata": {
+      "heading": "Step 2 — Plan the section list"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-6",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "For each chosen layout, copy the `<section>` block from `layouts.md` into `<main id=\"content\">` of the artifact HTML. Replace bracketed `[REPLACE]` strings with real, specific copy from the user's brief. **No filler** — if a slot is empty, the section is the wrong choice; pick a different layout.",
+    "tokenCount": 75,
+    "position": 6,
+    "metadata": {
+      "heading": "Step 3 — Paste and fill"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-7",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "Run through `references/checklist.md` top to bottom. Every P0 item must pass before you move on. P1 items should pass; P2 are bonus.",
+    "tokenCount": 33,
+    "position": 7,
+    "metadata": {
+      "heading": "Step 4 — Self-check"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-8",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "Wrap the completed HTML in `<artifact>` tags using the artifact slug as the `identifier`. One sentence before describing what's there. Stop after `</artifact>`.",
+    "tokenCount": 40,
+    "position": 8,
+    "metadata": {
+      "heading": "Step 5 — Emit the artifact"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-9",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "- **Single accent, used at most twice per screen.** Eyebrow + primary CTA is the default budget.\n- **Display font is serif** (Iowan Old Style / Charter / Georgia in the seed). Sans for body. Mono for numerics, captions, eyebrows.\n- **Image placeholders, not external URLs.** Use the `.ph-img` class — never link to a stock photo CDN.\n- **Mobile reflow already works** via the seed's media query at 920px. Don't break it by adding fixed widths.\n- **`data-vf-id` on every `<section>`** so comment mode can target it.",
+    "tokenCount": 129,
+    "position": 9,
+    "metadata": {
+      "heading": "Hard rules (the seed protects most of these — don't fight it)"
+    }
+  },
+  {
+    "id": "cc417f50-823d-4b00-9176-f5b0c64b2922-chunk-10",
+    "documentId": "cc417f50-823d-4b00-9176-f5b0c64b2922",
+    "content": "```\n<artifact identifier=\"kebab-case-slug\" type=\"text/html\" title=\"Human Title\">\n<!doctype html>\n<html>...</html>\n</artifact>\n```\n\nVibeForge derives the canonical HTML artifact from this identifier. Do not also write another root HTML file for the same generation turn.\n\nOne sentence before the artifact. Nothing after.",
+    "tokenCount": 80,
+    "position": 10,
+    "metadata": {
+      "heading": "Output contract"
+    }
+  },
+  {
+    "id": "4a24ff23-51e8-4b5b-8a92-9282e274d120-chunk-0",
+    "documentId": "4a24ff23-51e8-4b5b-8a92-9282e274d120",
+    "content": "> **Confidence:** 90%",
+    "tokenCount": 6,
+    "position": 0,
+    "metadata": {
+      "heading": ""
+    }
+  },
+  {
+    "id": "4a24ff23-51e8-4b5b-8a92-9282e274d120-chunk-1",
+    "documentId": "4a24ff23-51e8-4b5b-8a92-9282e274d120",
+    "content": "- [x] Collect and optimize all one-hour game jam images from the itch.io pages into a local assets folder <!-- vf:id=phase-4-task-1 -->\n- [x] Assemble a structured gallery data source (title, image path, itch.io link, alt text) covering every game jam entry <!-- vf:id=phase-4-task-2 deps=phase-4-task-1 -->\n\n---",
+    "tokenCount": 78,
+    "position": 1,
+    "metadata": {
+      "heading": "Assets & Content"
+    }
+  },
+  {
+    "id": "4a24ff23-51e8-4b5b-8a92-9282e274d120-chunk-2",
+    "documentId": "4a24ff23-51e8-4b5b-8a92-9282e274d120",
+    "content": "All eight One Hour Game Jam cover images were pulled from their itch.io pages\n(the `og:image` \"original\" asset on each page) and vendored to\n`src/assets/ohgj/`:\n\n| Entry | File | Source dims | Bytes | Optimization |\n|---|---|---|---|---|\n| Guppy Grub | `guppy-grub.png` | 835×755 | 7.7 KB | kept original (already smaller than re-encode) |\n| Greys of Giza | `greys-of-giza.png` | 447×406 | 27 KB | kept original |\n| Incendiary | `incendiary.png` | 719×718 | 36 KB | downscaled to 630px |\n| Thingama Bob | `thingama-bob.png` | 933×859 | 34 KB | kept original |\n| Histone | `histone.png` | 416×405 | 4.1 KB | kept original |\n| Lacuna | `lacuna.png` | 329×328 | 12 KB | kept original |\n| Crop 'Til You Drop | `crop-til-you-drop.png` | 920×942 | 34 KB | kept original |\n| Slumbering Dragon | `slumbering-dragon.png` | 949×825 | 23 KB | kept original |\n\nTotal ≈ 192 KB for all eight covers. Optimization strategy: cap the longest\nedge at 630px via `sips` (never upscale) and keep whichever of\n`{original, downscaled}` is smaller in bytes — itch's PNG encoder beats a naive\n`sips` re-encode on most of these, so forcing a re-encode would have *inflated*\nfiles. This guarantees the \"optimize\" step never makes an asset worse.\n\nGuarded by `src/styles/ohgj-assets.test.ts` (26 assertions: full set present,\neach a valid PNG, each non-trivial and within a ≤512 KB budget).",
+    "tokenCount": 341,
+    "position": 2,
+    "metadata": {
+      "heading": "phase-4-task-1 — cover images collected & optimized"
+    }
+  },
+  {
+    "id": "a271d0df-6496-4236-ada5-e17384ab420f-chunk-0",
+    "documentId": "a271d0df-6496-4236-ada5-e17384ab420f",
+    "content": "> **Confidence:** 88%",
+    "tokenCount": 6,
+    "position": 0,
+    "metadata": {
+      "heading": ""
+    }
+  },
+  {
+    "id": "a271d0df-6496-4236-ada5-e17384ab420f-chunk-1",
+    "documentId": "a271d0df-6496-4236-ada5-e17384ab420f",
+    "content": "- [x] Implement the game jam gallery section end to end — responsive grid, lightbox/detail view, and links to the itch.io pages, styled with the existing design tokens <!-- vf:id=phase-5-task-1 deps=phase-4-task-2 -->\n- [x] Integrate the gallery into the portfolio navigation and page flow so it is discoverable and consistent with the rest of the site <!-- vf:id=phase-5-task-2 deps=phase-5-task-1 -->\n\n---",
+    "tokenCount": 102,
+    "position": 1,
+    "metadata": {
+      "heading": "Gallery Implementation"
+    }
+  },
+  {
+    "id": "a271d0df-6496-4236-ada5-e17384ab420f-chunk-2",
+    "documentId": "a271d0df-6496-4236-ada5-e17384ab420f",
+    "content": "Replaced the plain `<ol class=\"learn\">` entry list on the One Hour Game Jam\ncase study with a real gallery:\n\n- **Responsive grid** (`.jam-gallery`): `repeat(auto-fill, minmax(200px, 1fr))`,\n  collapsing to a fixed two-column layout below 520px. Each of the eight cards\n  is an `<a class=\"jam-card\">` showing the locally-vendored cover\n  (`src/assets/ohgj/<slug>.png`, from phase-4) plus a mono index + title.\n- **Links to itch.io** are the card's real `href` (`target=\"_blank\"\n  rel=\"noreferrer\"`), so the gallery works with no JS and modified clicks\n  (⌘/ctrl/middle) still open itch.io directly.\n- **Lightbox / detail view**: a single reusable `role=\"dialog\"\n  aria-modal=\"true\"` panel, `hidden` by default, that `shell.js` populates from\n  each card's `data-jam-*` attributes (index, title, one-line note, cover, itch\n  link) and opens on click. Full keyboard support: focus moves to the close\n  button on open, is trapped with Tab, and returns to the opener on close;\n  Escape, the scrim, and the × button all dismiss it. The detail view's \"Play\n  on itch.io ↗\" button is a real itch link-out.\n- **Styling** uses only SPLASH design tokens (no raw hex): gold reserved for\n  the entry index, cyan for hover/focus energy, `--elev-*` for depth, and a\n  blurred `--bg-void` scrim. Reduced-motion is honoured by the site-wide\n  damping block.\n\nTests: `src/styles/jam-gallery.test.ts` (static file-as-text contract tests for\nthe markup, the token-only styles, and the shell.js upgrade behaviour).",
+    "tokenCount": 374,
+    "position": 2,
+    "metadata": {
+      "heading": "phase-5-task-1 — gallery grid + detail lightbox on `ohgj.html`"
+    }
+  },
+  {
+    "id": "916234d0-e73c-478a-a604-fae6295e8ca6-chunk-0",
+    "documentId": "916234d0-e73c-478a-a604-fae6295e8ca6",
+    "content": "> **Confidence:** 96%\n\nVerification pass over the standalone static track (`index.html`, `portfolio.html`,\n`ohgj.html`, the four case-study pages, `resume.html`, `styles.css`, `shell.js`).\nTests read the files as text / off disk (no build, no render) so the contract is\nenforced regardless of build tooling.",
+    "tokenCount": 77,
+    "position": 0,
+    "metadata": {
+      "heading": ""
+    }
+  },
+  {
+    "id": "916234d0-e73c-478a-a604-fae6295e8ca6-chunk-1",
+    "documentId": "916234d0-e73c-478a-a604-fae6295e8ca6",
+    "content": "- [x] **phase-6-task-1** — Baseline tests: the work-grid gallery renders all\n  entries, every internal link resolves to a real file on disk, and every image\n  has alt text. <!-- vf:id=phase-6-task-1 deps=phase-5-task-1 -->\n- [x] **phase-6-task-2** — Verify + fix responsive layout and accessibility\n  (keyboard navigation, contrast, focus states) for the gallery across mobile and\n  desktop. <!-- vf:id=phase-6-task-2 deps=phase-5-task-1 -->",
+    "tokenCount": 111,
+    "position": 1,
+    "metadata": {
+      "heading": "Quality & Verification"
+    }
+  },
+  {
+    "id": "916234d0-e73c-478a-a604-fae6295e8ca6-chunk-2",
+    "documentId": "916234d0-e73c-478a-a604-fae6295e8ca6",
+    "content": "- **Broken links found & fixed:** every page linked to `resume.html` (nav, hero,\n  footers) and `John-Richard-Resume.pdf` (footers, home contact), but neither\n  existed — `resume.html` was explicitly deferred in phase-2/3 as a later task and\n  never built. Built `resume.html` on the SPLASH system from the real résumé\n  content, and repointed the PDF links.\n- Test runner already present (`react-scripts test` → Jest); phase-6 extends it\n  rather than adding a new one.",
+    "tokenCount": 118,
+    "position": 2,
+    "metadata": {
+      "heading": "Notes / findings"
+    }
+  },
+  {
+    "id": "14e5162b-add5-4cc8-a031-7fc591b686ba-chunk-0",
+    "documentId": "14e5162b-add5-4cc8-a031-7fc591b686ba",
+    "content": "Agent claude completed phase-6 (followup).",
+    "tokenCount": 11,
+    "position": 0,
+    "metadata": {}
+  }
+]

@@ -1,21 +1,23 @@
 {
   "files": {
-    "main.css": "/static/css/main.6627011d.css",
-    "main.js": "/static/js/main.20f07ce7.js",
+    "main.css": "/static/css/main.6340194c.css",
+    "main.js": "/static/js/main.e6d6cdc9.js",
     "static/media/pogo-rogue-banner.png": "/static/media/pogo-rogue-banner.00b680d8584c0de82ce7.png",
     "static/media/fido.jpg": "/static/media/fido.23f789bfdd9146e5bb11.jpg",
     "static/media/pogo-rogue.jpg": "/static/media/pogo-rogue.850a37930f0891b1e81f.jpg",
-    "static/media/headshot.png": "/static/media/headshot.835780511227414b36e2.png",
+    "static/media/grit-alpha.png": "/static/media/grit-alpha.869a68f0c31bd0ee8c16.png",
+    "static/media/dithered-headshot-circle.png": "/static/media/dithered-headshot-circle.c3126d189d9aaaf28ba8.png",
     "static/media/ohgj-banner.png": "/static/media/ohgj-banner.70c0988cee2e134e3c87.png",
     "static/media/wormwood-banner.png": "/static/media/wormwood-banner.344ca12298fb42d98d99.png",
     "static/media/blindside-banner.png": "/static/media/blindside-banner.2885ec5001dc47770551.png",
     "static/media/fido-banner.jpg": "/static/media/fido-banner.41b40c274ea9c4c2a2ca.jpg",
+    "static/media/grit.png": "/static/media/grit.4c2e0f146f1a5997cba7.png",
     "index.html": "/index.html",
-    "main.6627011d.css.map": "/static/css/main.6627011d.css.map",
-    "main.20f07ce7.js.map": "/static/js/main.20f07ce7.js.map"
+    "main.6340194c.css.map": "/static/css/main.6340194c.css.map",
+    "main.e6d6cdc9.js.map": "/static/js/main.e6d6cdc9.js.map"
   },
   "entrypoints": [
-    "static/css/main.6627011d.css",
-    "static/js/main.20f07ce7.js"
+    "static/css/main.6340194c.css",
+    "static/js/main.e6d6cdc9.js"
   ]
 }
